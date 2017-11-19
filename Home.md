@@ -6,3 +6,5 @@
 [A Nice docker Image of Python 3](https://hub.docker.com/r/waleedka/modern-deep-learning/)
 
 [A Nice summary Object Detection and Segmentation on CoCo data set](http://presentations.cocodataset.org/Places17-GMRI.pdf)
+
+[A Face Segmentation and swap technology](https://arxiv.org/pdf/1704.06729.pdf).
