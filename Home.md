@@ -4,3 +4,5 @@
 [A Nice docker Image](https://github.com/floydhub/dl-docker)
 
 [A Nice docker Image of Python 3](https://hub.docker.com/r/waleedka/modern-deep-learning/)
+
+[A Nice summary Object Detection and Segmentation on CoCo data set](http://presentations.cocodataset.org/Places17-GMRI.pdf)
