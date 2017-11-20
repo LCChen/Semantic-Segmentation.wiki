@@ -10,3 +10,5 @@
 [A Face Segmentation and swap technology](https://arxiv.org/pdf/1704.06729.pdf). 
 
 [A Face Segmentation and swap technology code base](https://github.com/YuvalNirkin/face_segmentation)
+
+[A Face Alignment Video] (https://www.youtube.com/watch?v=SLLZr9IjPcE) 
