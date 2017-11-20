@@ -7,4 +7,6 @@
 
 [A Nice summary Object Detection and Segmentation on CoCo data set](http://presentations.cocodataset.org/Places17-GMRI.pdf)
 
-[A Face Segmentation and swap technology](https://arxiv.org/pdf/1704.06729.pdf).
+[A Face Segmentation and swap technology](https://arxiv.org/pdf/1704.06729.pdf). 
+
+[A Face Segmentation and swap technology code base](https://github.com/YuvalNirkin/face_segmentation)
