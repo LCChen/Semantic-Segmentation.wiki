@@ -15,3 +15,5 @@
 [人脸对齐](https://www.youtube.com/watch?v=qzmcU2XZmXI)
 
 [Face Landmark 3D from 2D image](https://www.youtube.com/watch?v=_1BBKipyR44)
+
+[Face Track Algorithm](https://github.com/nrupatunga/PY-GOTURN)
