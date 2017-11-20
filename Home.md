@@ -12,3 +12,4 @@
 [A Face Segmentation and swap technology code base](https://github.com/YuvalNirkin/face_segmentation)
 
 [A Face Alignment Video](https://www.youtube.com/watch?v=SLLZr9IjPcE) 
+[人脸对齐](https://www.youtube.com/watch?v=qzmcU2XZmXI)
