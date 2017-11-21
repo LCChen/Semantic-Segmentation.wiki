@@ -18,3 +18,4 @@
 
 [General Object Track Algorithm](https://github.com/nrupatunga/PY-GOTURN)
 [Object Track using siamese](http://www.robots.ox.ac.uk/~luca/siamese-fc.html)
+[SqueezeDet related code](https://github.com/kvmanohar22/caffe)
